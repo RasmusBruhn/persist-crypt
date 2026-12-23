@@ -1,7 +1,4 @@
-//!
-//! Implements persistent objects for encryption/decryption which can be given a
-//! password once, validate it, and then used an indefinite number of times
-//!
+#![doc = include_str!("../README.md")]
 
 use anyhow::{Result, anyhow};
 
