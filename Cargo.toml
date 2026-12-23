@@ -1,9 +1,10 @@
 [package]
 name = "persist-crypt"
 description = "This package implements a persistent encrypt/decrypt object which is given a password once and can be used as long as the object lives"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 license = "MIT OR Apache-2.0"
+repository = "https://github.com/RasmusBruhn/persist-crypt"
 
 [dependencies]
 anyhow = "1.0.105"
