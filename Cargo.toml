@@ -1,0 +1,11 @@
+[package]
+name = "persist-crypt"
+description = "This package implements a persistent encrypt/decrypt object which is given a password once and can be used as long as the object lives"
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+anyhow = "1.0.105"
+simple_crypt = "0.2.3"
+blake3 = "1.8.9"
