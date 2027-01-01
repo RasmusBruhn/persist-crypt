@@ -26,3 +26,13 @@ let decrypted = crypt.decrypt_str(&encrypted).unwrap();
 
 assert_eq!(message, decrypted);
 ```
+
+## Changelog
+
+### Version 0.1.2
+
+- Updated dependencies
+
+### Version 0.1.1
+
+- Added repository field in Cargo.toml
